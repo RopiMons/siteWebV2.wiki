@@ -14,9 +14,14 @@ use path `../../../my/modulename`
 
 - Compte courant de l'ASBL Ropi : `*[compteCourant]` : ex "BE20 5230 8074 0956"
 - Fonds de garantie de l'ASBL Ropi :  `*[compteFondGarantie]` : ex "BE29 5230 4710 2164"
-- Montant de la cotisation privé d'un particulier en Euro € : `*[cotisationPriveEuro]` : ex "15"
-- Montant de la cotisation privé d'un particulier en Ropi R : `*[cotisationPriveRopi]` : ex "10"
+- Montant de la cotisation d'un usager en Euro € : `*[cotisationUsagerEuro]` : ex "15"
+- Montant de la cotisation d'un usager en Ropi R : `*[cotisationUsagerRopi]` : ex "10"
+- Montant de la cotisation d'une association en Euro € : `*[cotisationAssociationEuro]` : ex "20"
+- Montant de la cotisation d'une association en Ropi R : `*[cotisationAssociationRopi]` : ex "15"
+- Montant de la cotisation d'un prestataire en Euro € : `*[cotisationPrestataireEuro]` : ex "25"
+- Montant de la cotisation d'un prestataire en Ropi R : `*[cotisationPrestataireRopi]` : ex "20"
 - Adresse du siège sociale de l'ASBL Ropi : `*[adresseSiegeSocial]` : ex "Rue de Ghlin, 24 - 7012 Jemappes"
+
  
 ### Access to documents
 
