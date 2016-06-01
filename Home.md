@@ -1,14 +1,16 @@
-# How to use te Ropi web site
+# How to use the Ropi web site
 
-## Access to pages 
+## Special CMS links  
+
+### Access to pages 
 
 use path `../../../../page/pagename` or simply `pagename`
 
-## Access to modules
+### Access to modules
 
 use path `../../../my/modulename`
 
-## Access to site variables
+### Access to site variables
 
 todo Laurent
  
