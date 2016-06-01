@@ -21,6 +21,7 @@ use path `../../../my/modulename`
 - Montant de la cotisation d'un prestataire en Euro € : `*[cotisationPrestataireEuro]` : ex "25"
 - Montant de la cotisation d'un prestataire en Ropi R : `*[cotisationPrestataireRopi]` : ex "20"
 - Adresse du siège sociale de l'ASBL Ropi : `*[adresseSiegeSocial]` : ex "Rue de Ghlin, 24 - 7012 Jemappes"
+- Taxe de reconversion de Ropi en Euro en %: `*[taxeReconversion]` : ex "5" 
 - Tranche de reconversion 0 % d'un prestataire en Euro € : `*[trancheReconversionNullePrestataire]` : ex "200"
 - Tranche de reconversion 0 % d'une association en Euro € : `*[trancheReconversionNulleAssociation]` : ex "100"
 
