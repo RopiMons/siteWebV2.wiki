@@ -25,7 +25,7 @@ use path `../../../my/modulename`
 - Tranche de reconversion 0 % d'un prestataire en Euro € : `*[trancheReconversionNullePrestataire]` : ex "200"
 - Tranche de reconversion 0 % d'une association en Euro € : `*[trancheReconversionNulleAssociation]` : ex "100"
 - Email d'information générale : `*[emailInfo]`: ex "info@ropi.be"
-- Email de support pour les prestataires : `*[emailInfo]`: ex "support@ropi.be"
+- Email de support pour les prestataires : `*[emailSupport]`: ex "support@ropi.be"
  
 ### Access to documents
 
