@@ -9,7 +9,7 @@ Un `commerce` est toujours lié à un `membre authentifié`.
 
 # Etape 1 - enregistrement d'un membre usager
 
-- Une personne physique s'inscrit en tant que membre usager ou `membre authentifié` via `Mon espace Ropi -> Me connecter`.
+- Une personne physique s'inscrit en tant que membre usager ou `membre authentifié` via `Mon espace Ropi -> Me connecter -> inscription`.
     - La possibilité est offerte de s'inscrire comme membre *effectif* ou membre *sympathisant* (checkbox).
 - Un mail de confirmation est envoyé au nouveau `membre authentifié`.
     - Les instructions de paiement sont incluses au mail en cas de demande d'inscription en temps que membre *effectif*.
