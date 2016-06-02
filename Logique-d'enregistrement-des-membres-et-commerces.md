@@ -1,3 +1,12 @@
+# Lexique
+
+Correspondance entre les définitions du site web et les status / Règlement d'ordre intérieur du Ropi
+
+`membre authentifié` <-> membre usager (collège 3)
+`commerce`           <-> membre prestataire (collège 1) ou membre associatif (collège 2)
+
+Un `commerce` est toujours lié à un `membre authentifié`
+
 # Etape 1 - enregistrement en temps que membre usager
 
 - Une personne physique s'inscrit en tant que membre usager via `Mon espace Ropi -> Me connecter`.
