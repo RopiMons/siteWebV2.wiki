@@ -3,7 +3,7 @@
 - Une personne physique s'inscrit en tant que membre usager via `Mon espace Ropi -> Me connecter`.
     - La possibilité est offerte de s'inscrire comme membre *effectif* ou membre *sympathisant* (checkbox).
 - Un mail de confirmation est envoyé.
-    - Les instructions de paiement sont incluses au mail en cas de membre effectif.
+    - Les instructions de paiement sont incluses au mail en cas de demande d'inscription en temps que membre effectif.
 
 # Etape 2 - enregistrement d'un commerce.
 
