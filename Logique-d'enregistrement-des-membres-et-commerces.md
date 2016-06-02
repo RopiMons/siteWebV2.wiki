@@ -13,5 +13,4 @@ Pour enregistrer un commerce, il faut nécessairement être d'abord inscrit comm
 - Ajouter un commerce via `Mon espace Ropi -> Ajouter un commerce`
     - choisir d'inscrire le commerce comme membre *prestataire* ou comme *association*
     - le membre prestataire ou associatif est automatiquement un membre effectif.
-- Un mail de confirmation est envoyé avec les instructions de paiement.
-    - *[cotisationPrestataire] ou *[cotisationAssociation]
+- Un mail de confirmation est envoyé avec les instructions de paiement. Le montant de la cotisation dépend du type de prestataire.
