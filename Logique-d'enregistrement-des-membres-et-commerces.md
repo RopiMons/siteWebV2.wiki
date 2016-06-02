@@ -2,8 +2,8 @@
 
 Correspondance entre les définitions du site web et les status / Règlement d'ordre intérieur du Ropi
 
-`membre authentifié` <-> membre usager (collège 3)
-`commerce`           <-> membre prestataire (collège 1) ou membre associatif (collège 2)
+- `membre authentifié` <-> membre usager (collège 3)
+- `commerce`           <-> membre prestataire (collège 1) ou membre associatif (collège 2)
 
 Un `commerce` est toujours lié à un `membre authentifié`
 
