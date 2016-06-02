@@ -5,7 +5,7 @@
 - Un mail de confirmation est envoyé.
     - Les instructions de paiement sont incluses au mail en cas de demande d'inscription en temps que membre effectif.
 
-# Etape 2 - enregistrement d'un commerce.
+# Etape 2 - enregistrement d'un commerce
 
 Pour enregistrer un commerce, il faut nécessairement être d'abord inscrit comme membre usager (peu importe d'être membre effectif ou sympathisant).
 
