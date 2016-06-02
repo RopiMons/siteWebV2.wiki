@@ -7,7 +7,7 @@
 
 # Etape 2 - enregistrement d'un commerce.
 
-Pour enregistrer un commerce, il faut nécessairement être d'abord inscrit comme membre usager (peu importe d'être effectif ou sympathisant).
+Pour enregistrer un commerce, il faut nécessairement être d'abord inscrit comme membre usager (peu importe d'être membre effectif ou sympathisant).
 
 - Se logger avec son login de membre usager
 - Ajouter un commerce via `Mon espace Ropi -> Ajouter un commerce`
