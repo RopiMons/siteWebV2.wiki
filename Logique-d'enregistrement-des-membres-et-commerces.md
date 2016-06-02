@@ -1,6 +1,6 @@
 # Lexique
 
-Correspondance entre les définitions du site web et les status / Règlement d'ordre intérieur du Ropi
+Correspondance entre les définitions du site web et les status / règlement d'ordre intérieur du Ropi
 
 - `membre authentifié` <-> membre usager (collège 3)
 - `commerce`           <-> membre prestataire (collège 1) ou membre associatif (collège 2)
