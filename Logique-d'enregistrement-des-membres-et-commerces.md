@@ -11,8 +11,10 @@ Un `commerce` est toujours lié à un `membre authentifié`
 
 - Une personne physique s'inscrit en tant que membre usager via `Mon espace Ropi -> Me connecter`.
     - La possibilité est offerte de s'inscrire comme membre *effectif* ou membre *sympathisant* (checkbox).
-- Un mail de confirmation est envoyé.
-    - Les instructions de paiement sont incluses au mail en cas de demande d'inscription en temps que membre effectif.
+- Un mail de confirmation est envoyé au nouveau membre.
+    - Les instructions de paiement sont incluses au mail en cas de demande d'inscription en temps que membre *effectif*.
+        - en cas de non paiement de la cotisation, le membre devient *sympathisant*
+
 
 # Etape 2 - enregistrement d'un commerce
 
