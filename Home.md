@@ -19,5 +19,5 @@ Les pages sont éditables via le CMS (Espace Admin dans le menu du site)
 - [Template des emails envoyés automatiquement](https://github.com/RopiMons/siteWebV2/wiki/Template-des-emails-envoy%C3%A9s-automatiquement)
 
 
-## Pour les développeurs
+## Coin des développeurs
 
