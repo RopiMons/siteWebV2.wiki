@@ -20,21 +20,20 @@ Sont parsés :
 - Montant de la cotisation d'un prestataire en Euro € : `*[cotisationPrestataireEuro]` : ex "25"
 - Montant de la cotisation d'un prestataire en Ropi R : `*[cotisationPrestataireRopi]` : ex "20"
 
-## Adresses
-
-- Adresse du siège sociale de l'ASBL Ropi : `*[adresseSiegeSocial]` : ex "Rue de Ghlin, 24 - 7012 Jemappes"
-
 ## Tarif des reconversions
 
 - Taxe de reconversion de Ropi en Euro en %: `*[taxeReconversion]` : ex "5" 
 - Tranche de reconversion 0 % d'un prestataire en Euro € : `*[trancheReconversionNullePrestataire]` : ex "200"
 - Tranche de reconversion 0 % d'une association en Euro € : `*[trancheReconversionNulleAssociation]` : ex "100"
 
-## emails 
+## Contacts 
 
 - Email d'information générale : `*[emailInfo]`: ex "info@ropi.be"
 - Email de support pour les prestataires : `*[emailSupport]`: ex "support@ropi.be"
 - Email de support pour les bénévoles : `*[emailAdmin]`: ex "admin@ropi.be"
+- Adresse du siège sociale de l'ASBL Ropi : `*[adresseSiegeSocial]` : ex "Rue de Ghlin, 24 - 7012 Jemappes"
+- Téléphone de support : `*[telSupport]` : ex "+32-65-345098"
+
 
 ## lien url
 
