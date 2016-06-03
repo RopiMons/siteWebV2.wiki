@@ -1,16 +1,15 @@
-## Special CMS links  
 
-### Access to pages 
+# Access to pages 
 
 use path `../../../../page/pagename` or simply `pagename`
 
-### Access to modules
+# Access to modules
 
 use path `../../../my/modulename`
 
 
  
-### Access to documents
+# Access to documents
 
 Documents are stored on `https://github.com/RopiMons/RopiDocs`
 
