@@ -1,2 +1,8 @@
-# How to use the Ropi web site
+# Comment utiliser le site web Ropi
+
+## Pour les rédacteurs
+
+
+
+## Pour les développeurs
 
