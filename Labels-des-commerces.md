@@ -24,17 +24,31 @@
 - produits label Nature & Progrès
 - produits équitables
 
-# Type de produit / service
+# Type de commerce / entreprise
 
-- alimentation
-- fruit et légume
-- viande
-- transport
+- brasserie
+- brasseur
 - coiffeur
-- design web
 - design 
-- sandwicherie
 - friterie
 - restaurant
+- architecte
+- artisan
+- ...
+
+
+# Type de produit / service
+
+- alimentation générale
+- fruits
+- légumes
+- viande
+- transport
+- site web
+- communication graphique 
+- thé
 - café
+- pizza
+-
 ....
+
