@@ -32,7 +32,7 @@ Sont parsés :
 - Email de support pour les prestataires : `*[emailSupport]`: ex "support@ropi.be"
 - Email de support pour les bénévoles : `*[emailAdmin]`: ex "admin@ropi.be"
 - Adresse du siège sociale de l'ASBL Ropi : `*[adresseSiegeSocial]` : ex "Rue de Ghlin, 24 - 7012 Jemappes"
-- Téléphone de support : `*[telSupport]` : ex "+32-65-345098"
+- Téléphone de support : `*[telSupport]` : ex "065/680.214"
 
 
 ## lien url
