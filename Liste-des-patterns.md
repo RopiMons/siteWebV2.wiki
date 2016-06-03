@@ -1,4 +1,5 @@
-# Access to site variables
+
+Les patterns sont des codes qui peuvent être utilisés dans les textes et remplacés par ce qu'ils référencent
 
 ## Comptes en banque
 
