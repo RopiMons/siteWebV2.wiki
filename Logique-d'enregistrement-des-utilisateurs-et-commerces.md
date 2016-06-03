@@ -10,9 +10,9 @@ Un `commerce` est toujours lié à un `utilisateur` authentifié (qui a validé 
 # Etape 1 - enregistrement d'un utilisateur
 
 - Une personne physique s'inscrit en tant qu'`utilisateur` via `Mon espace Ropi -> Me connecter -> inscription`.
-    - La possibilité est offerte de s'inscrire comme *sympathisant* ou comme membre du collège des usagers (membre *effectif*).
+    - La possibilité est offerte de s'inscrire comme *sympathisant* ou comme membre du collège des usagers (on dit aussi qu'il s'agit d'un membre effectif du collège des usagers).
 - Un mail de confirmation est envoyé au nouvel `utilisateur` qui après avoir cliqué sur le lien de confirmation devient `utilisateur authentifié`.
-    - Les instructions de paiement sont incluses au mail en cas de demande d'inscription en temps que membre usager *effectif*.
+    - Les instructions de paiement sont incluses au mail en cas de demande d'inscription en temps que membre du colège des usagers.
         - en cas de non paiement de la cotisation, l'utilisateur est considéré comme *sympathisant*.
 
 
