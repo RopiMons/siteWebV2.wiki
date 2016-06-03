@@ -1,7 +1,7 @@
 
 # Access to pages 
 
-use path `../../../../page/pagename` or simply `pagename`
+use path `../../../../page/pagename` 
 
 # Access to modules
 
