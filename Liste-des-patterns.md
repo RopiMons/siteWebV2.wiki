@@ -1,5 +1,10 @@
 
-Les patterns sont des codes qui peuvent être utilisés dans les textes et remplacés par ce qu'ils référencent
+Les patterns sont des codes qui peuvent être utilisés dans les textes et remplacés par ce qu'ils référencent.
+
+Sont parsés : 
+
+- les pages statiques du CMS
+- les twigs des emails automatiques
 
 ## Comptes en banque
 
@@ -30,3 +35,7 @@ Les patterns sont des codes qui peuvent être utilisés dans les textes et rempl
 - Email d'information générale : `*[emailInfo]`: ex "info@ropi.be"
 - Email de support pour les prestataires : `*[emailSupport]`: ex "support@ropi.be"
 - Email de support pour les bénévoles : `*[emailAdmin]`: ex "admin@ropi.be"
+
+## lien url
+
+- `[testàAfficher](http://mylink.com)`
